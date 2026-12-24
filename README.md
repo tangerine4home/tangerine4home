@@ -1,16 +1,18 @@
-## Hi there 👋
+### Hi, I'm Vincent Tan 👋
 
-<!--
-**tangerine4home/tangerine4home** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Former SME owner in Singapore, now building AI systems by hand.
+No CS background — I learn by shipping.
 
-Here are some ideas to get you started:
+**What I'm building**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Héyì (合议)](https://github.com/tangerine4home/heyi)** — an open-source
+  layer that puts a second AI model, and a human, in the loop before an
+  agent acts. MIT licence.
+- **Tangerine Home** — a private home system running a household of three
+  on WhatsApp: family assistant, document archive, tasks, calendar,
+  email, memory, on a home server. In private beta; the code is not public.
+
+**Find me**
+- Site — [tangerine-home.com](https://tangerine-home.com)
+- Blog — [blog.tangerine-home.com](https://blog.tangerine-home.com)
+- LinkedIn — [in/tangerine-ai-system](https://www.linkedin.com/in/tangerine-ai-system)
