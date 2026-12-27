@@ -1,6 +1,6 @@
 ### Hi, I'm Vincent Tan 👋
 
-Former SME owner in Singapore, now building AI systems by hand.
+Former SME owner in Singapore, now building AI systems with AI agents.
 No CS background — I learn by shipping.
 
 **What I'm building**
